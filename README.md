@@ -4,7 +4,7 @@
 
 ## 🖥️ About me
 
-<img align="right" src="./assets/coding.gif" width="310" alt="Linux developer coding"/>
+<img align="right" src="./assets/coding-v2.gif" width="310" alt="Linux developer coding"/>
 
 I am passionate about software development, Linux and technology.
 
